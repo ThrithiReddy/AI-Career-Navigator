@@ -6,10 +6,6 @@ It features advanced modules for **resume building**, **aptitude & technical tes
 
 > ⚠️ Note: The repository structure may seem a bit disorganized, but running each component step-by-step as shown below will successfully launch the full project.
 
-[![GitHub license](https://img.shields.io/github/license/xHarshit/AI Career Navigator-Smart-Campus-Placement-Portal)](https://github.com/xHarshit/AI Career Navigator-Smart-Campus-Placement-Portal/blob/main/LICENSE)
-[![GitHub issues](https://img.shields.io/github/issues/xHarshit/AI Career Navigator-Smart-Campus-Placement-Portal)](https://github.com/xHarshit/AI Career Navigator-Smart-Campus-Placement-Portal/issues)
-[![GitHub stars](https://img.shields.io/github/stars/xHarshit/AI Career Navigator-Smart-Campus-Placement-Portal)](https://github.com/xHarshit/AI Career Navigator-Smart-Campus-Placement-Portal/stargazers)
-
 ---
 
 ## 🚀 Features
