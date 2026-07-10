@@ -1,177 +1,358 @@
-# 🎓 AI Career Navigator – AI Career Navigator
+# 🎓 AI Career Navigator
 
-AI Career Navigator is an integrated **AI-powered platform** designed to streamline and elevate the campus placement experience for **students**, **training and placement officers (TPOs)**, and **recruiters**.
+AI Career Navigator is an integrated **AI-powered placement preparation platform** designed to streamline and enhance the campus placement experience for **students, Training and Placement Officers (TPOs), and recruiters**.
 
-It features advanced modules for **resume building**, **aptitude & technical tests**, **AI-proctored interviews**, and **performance analytics**, making students industry-ready and boosting placement outcomes.
-
-> ⚠️ Note: The repository structure may seem a bit disorganized, but running each component step-by-step as shown below will successfully launch the full project.
+The platform provides advanced modules for **resume building, aptitude testing, DSA assessments, AI-proctored interviews, resume ATS scoring, and performance analytics**, helping students become industry-ready.
 
 ---
 
-## 🚀 Features
-### 👨‍🎓 Student Portal
+## 📌 Project Overview
 
-- **📊 Aptitude Test**  
-  Timed logical reasoning tests with automatic scoring and face recognition-based proctoring.
+AI Career Navigator is a full-stack AI ecosystem that combines Artificial Intelligence, Machine Learning, Computer Vision, and Web Technologies to improve placement preparation and evaluation.
 
-- **📈 Aptitude Analysis Dashboard**  
-  Topic-wise performance visualizations including accuracy, speed, and strength analysis.
+The platform consists of:
 
-- **💻 DSA Coding Test**  
-  Real-time coding environment with question tracking and attempt logging.
-
-- **📉 DSA Performance Dashboard**  
-  Monitor scores, improvement history, and accuracy for each coding attempt.
-
-- **🎙️ AI-Proctored Mock Interviews**  
-  Real-time webcam-based interviews with attention tracking and expression monitoring.
-
-- **🧾 Resume Builder**  
-  Create and download structured, professional resumes.
-
-- **📄 Resume ATS Scoring**  
-  Get resume scores based on ATS keyword compatibility.
-
-- **📢 Announcements**  
-  View placement updates and notifications from TPOs.
-
-- **🙍 Student Profile**  
-  Manage academic/personal info and view individual test/interview performance.
+- 👨‍🎓 Student Portal
+- 🧑‍🏫 TPO Dashboard
+- 🏢 Recruiter Dashboard
+- 🧾 Resume Builder & ATS Analyzer
+- 💻 Coding Assessment Platform
+- 🎙️ AI Interview Evaluation System
+- 📊 Performance Analytics Dashboard
 
 ---
 
-### 🧑‍🏫 TPO & Company Dashboard
+# 🚀 Features
 
-- 📊 Monitor student readiness with analytics  
-- 📋 Post jobs, internships, or announcements  
-- 📈 Export reports on aptitude, coding, and interview performance
+## 👨‍🎓 Student Portal
 
----
+### 📊 Aptitude Test
+- Timed logical reasoning tests
+- Automatic scoring system
+- Face recognition-based proctoring
 
-## 🧠 Tech Stack
+### 📈 Aptitude Analysis Dashboard
+- Topic-wise performance analysis
+- Accuracy and speed tracking
+- Strength and improvement analysis
 
-| Layer         | Technologies                                           |
-|---------------|--------------------------------------------------------|
-| **Frontend**  | HTML, CSS, Streamlit                                  |
-| **Backend**   | Node.js, Python                                       |
-| **ML/AI**     | OpenCV, TensorFlow, scikit-learn, face_recognition    |
-| **Database**  | MongoDB                                               |
+### 💻 DSA Coding Test
+- Real-time coding environment
+- Question tracking
+- Attempt logging
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![face_recognition](https://img.shields.io/badge/Face_Recognition-0A192F?style=for-the-badge&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+### 📉 DSA Performance Dashboard
+- Score monitoring
+- Improvement history
+- Coding accuracy analysis
 
----
+### 🎙️ AI-Proctored Mock Interviews
+- Webcam-based interviews
+- Attention tracking
+- Facial expression monitoring
+- AI-based interview evaluation
 
-## 🛡️ AI Face Recognition Proctoring
+### 🧾 Resume Builder
+- Create structured professional resumes
+- Download resume documents
 
-- Real-time webcam face detection and tracking  
-- Alerts for multiple faces or user looking away  
-- Facial expression analysis during mock interviews  
+### 📄 Resume ATS Scoring
+- Resume keyword analysis
+- ATS compatibility scoring
+- Skill matching
 
+### 📢 Announcements
+- Placement updates
+- Internship notifications
 
+### 🙍 Student Profile
+- Manage academic details
+- Track individual performance
 
-## 🛠️ How to Run Locally
-
-### Prerequisites
-
-Before running the project, make sure the following are installed and set up on your system:
-
-- ✅ MongoDB installed and running  
-  → [Download MongoDB](https://www.mongodb.com/try/download/community)
-
-- ✅ Node.js installed  
-  → [Download Node.js](https://nodejs.org/en/download/)
 
 ---
 
-## 🔐 API Configuration
+# 🧑‍🏫 TPO & Recruiter Dashboard
 
-To enable AI-powered features such as interview feedback and resume scoring using Gemini AI, you'll need to set up your Gemini API Key.
+Features include:
 
-1. Get your Gemini API Key:
-   - Visit: https://aistudio.google.com/app/apikey
-   - Sign in with your Google account and generate a new API key.
+- 📊 Monitor student placement readiness
+- 📋 Post jobs, internships, and announcements
+- 📈 Analyze aptitude, coding, and interview performance
+- 📤 Export performance reports
 
-2. Add the API key to the respective .env files:
-
-📁 MockInter/.env
-📁 ResumeATS/.env
-
-GEMINI_API_KEY=your_api_key_here
-
-⚠️ Make sure to replace your_api_key_here with your actual API key. Do not share this key publicly.
-
-3. Restart the modules (MockInterview & ResumeATS) after setting the environment variables.
 
 ---
 
-### Steps
+# 🛡️ AI Face Recognition Proctoring
 
-1. **Clone the repository**
+The platform includes AI-based monitoring features:
 
-```bash
-git clone https://github.com/your-username/AI Career Navigator.git
-cd AI Career Navigator
+- Real-time webcam face detection
+- Face tracking
+- Multiple face detection alerts
+- User attention monitoring
+- Facial expression analysis during interviews
+
+
+---
+
+# 🏗️ System Architecture
+
+```
+              Students / TPO / Recruiters
+                         |
+                         |
+                 Frontend Layer
+              HTML | CSS | Streamlit
+                         |
+                         |
+                Backend Services
+              Python | Node.js
+                         |
+                         |
+                AI Processing Layer
+ OpenCV | TensorFlow | scikit-learn | face_recognition
+                         |
+                         |
+                    Database
+                     MongoDB
 ```
 
-2. **Start the Node.js server**
+---
+
+# 📸 Screenshots
+
+Add your screenshots inside the `screenshots` folder.
+
+Example:
+
+### Student Dashboard
+
+![Student Dashboard](screenshots/student-dashboard.png)
+
+
+### Resume ATS Analysis
+
+![Resume ATS](screenshots/resume-ats.png)
+
+
+### AI Mock Interview
+
+![AI Interview](screenshots/mock-interview.png)
+
+
+### Analytics Dashboard
+
+![Analytics](screenshots/analytics.png)
+
+
+---
+
+# 🧠 Tech Stack
+
+
+| Layer | Technologies |
+|------|--------------|
+| Frontend | HTML, CSS, Streamlit |
+| Backend | Python, Node.js |
+| AI/ML | OpenCV, TensorFlow, scikit-learn, face_recognition |
+| Database | MongoDB |
+
+
+### Technologies Used
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white)
+
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+
+
+---
+
+# 🛠️ How to Run Locally
+
+
+## Prerequisites
+
+Install:
+
+✅ MongoDB
+
+Download:
+https://www.mongodb.com/try/download/community
+
+
+✅ Node.js
+
+Download:
+https://nodejs.org/en/download/
+
+
+---
+
+# 🔐 API Configuration
+
+To enable AI-powered features such as interview feedback and resume scoring using Gemini AI:
+
+1. Generate Gemini API Key:
+
+https://aistudio.google.com/app/apikey
+
+
+2. Add the API key:
+
+```
+GEMINI_API_KEY=your_api_key_here
+```
+
+
+Files:
+
+```
+MockInter/.env
+
+ResumeATS/.env
+```
+
+
+⚠️ Do not expose API keys publicly.
+
+
+---
+
+# ▶️ Running the Project
+
+
+## Clone Repository
+
+```bash
+git clone https://github.com/ThrithiReddy/AI-Career-Navigator.git
+
+cd AI-Career-Navigator
+```
+
+
+## Start Node.js Server
 
 ```bash
 node server.js
 ```
 
-3. **Run each Streamlit module in a new terminal:**
+
+## Run Streamlit Modules
+
+
+### Aptitude Test
 
 ```bash
-# Aptitude Test
 cd Aptitude
+
 streamlit run AptiApp.py
+```
 
-# Aptitude Dashboard
+
+### Aptitude Dashboard
+
+```bash
 streamlit run InteractiveDashboard.py
+```
 
-# DSA Test
+
+### DSA Coding Test
+
+```bash
 cd ../CodingPract
+
 streamlit run DSA_app_db.py
+```
 
-# DSA Dashboard
+
+### DSA Dashboard
+
+```bash
 streamlit run DSA_dash.py
+```
 
-# Mock Interview
+
+### AI Mock Interview
+
+```bash
 cd ../MockInter
-streamlit run app.py
 
-# Resume Builder & ATS
-cd ../ResumeATS
 streamlit run app.py
 ```
 
-4. **Launch the frontend**
 
-Open `index.html` in a browser.
+### Resume Builder & ATS
+
+```bash
+cd ../ResumeATS
+
+streamlit run app.py
+```
+
+
+Open:
+
+```
+index.html
+```
+
+in your browser.
+
 
 ---
 
-## 📈 Future Enhancements
+# 🎥 Demo
 
-- Add support for regional languages  
-- Gamified tests with leaderboards  
-- Real-time placement drive tracking  
-- Admin dashboard with downloadable reports  
-- SMS/Email notification integration  
-- Mobile-friendly responsive design  
+Demo video coming soon.
+
+(Add your YouTube/Drive demo link here)
+
 
 ---
 
-## 🪪 License
+# 📈 Future Enhancements
 
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+- Regional language support
+- Gamified assessments with leaderboards
+- Real-time placement drive tracking
+- Admin dashboard
+- Email/SMS notification integration
+- Mobile application support
 
+
+---
+
+# 👩‍💻 Developer
+
+**Marri Thrithi Reddy**
+
+Computer Science Engineering Student
+
+
+GitHub:
+https://github.com/ThrithiReddy
+
+
+LinkedIn:
+https://www.linkedin.com/in/thrithi-reddy-56327527b
+
+
+---
+
+# 🪪 License
+
+This project is licensed under the MIT License.
